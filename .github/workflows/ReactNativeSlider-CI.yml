@@ -110,7 +110,7 @@ jobs:
 
   build-iOS-new-arch-app:
     name: Build example app iOS (Fabric)
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     needs: [verify-example-sources]
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
